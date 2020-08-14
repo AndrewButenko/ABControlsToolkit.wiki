@@ -27,3 +27,5 @@ Once the code is written, deployed to CDS as a webresource and published control
 Configure control the way shown in the following animated image:
 
 [[Images/TextAutocomplete_0001_ConfigureControl.gif]]
+
+Save and publish the form.
