@@ -1,6 +1,6 @@
 To use this control you have to download and install the latest version of AB Controls Toolkit on your CDS instance that is available in [Releases](/AndrewButenko/ABControlsToolkit/releases).
 
-Before configuration of the control create the JS webresource with function that accepts text string and returns promise with array of strings that are shown as autocomplete list. Here is the example of such function:
+You have to create the JS webresource with the function that accepts text string and returns promise with an array of strings that are shown as autocomplete list before configurating the control. Here is an example of such function:
 
 ```javascript
 function getAutocompleteItems(searchText){
@@ -23,7 +23,7 @@ function getAutocompleteItems(searchText){
 }
 ```
 
-Once the code is written, deployed to CDS as a webresource and published control can be configured.
+Once the code is written, deployed to the CDS as a webresource and published, control can be configured.
 Configure control the way shown in the following animated image:
 
 [[Images/TextAutocomplete_0001_ConfigureControl.gif]]

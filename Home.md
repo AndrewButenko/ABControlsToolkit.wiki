@@ -6,3 +6,4 @@ At the moment Toolkit has following controls:
 * Form Map Control (field-type control)
 * Grid Map Control (dataset-type control)
 * [Text Autocomplete Control (field-type control)](https://github.com/AndrewButenko/ABControlsToolkit/wiki/Text-Autocomplete-Control)
+* [Dependent Optionset (field-type control)](https://github.com/AndrewButenko/ABControlsToolkit/wiki/Dependent-Optionset-Control)
