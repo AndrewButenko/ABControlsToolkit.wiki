@@ -1,5 +1,5 @@
-# Dependent Optionset PCF (PowerApps Component Framework)
-This control is new implementation of classic task with limiting of options available in one optionset depending on the value chosen in second optionset.
+# Dependent Optionset Control
+This control is the new implementation of classic task with limiting of options available in one optionset depending on the value chosen in second optionset.
 
 # Usage Instructions
 1. To use this control you have to download and install the latest version of AB Controls Toolkit on your CDS instance that is available in [Releases](/AndrewButenko/ABControlsToolkit/releases).
