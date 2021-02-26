@@ -101,3 +101,6 @@ Here is description of every property available on the configuration object:
 ```
 
 As a result function has to return the formatted address.
+
+Once the webresource is created in the system and published configure it in the PCF control:
+[[Images/CompositeAddress/CA_Configure_Custom.gif]]
