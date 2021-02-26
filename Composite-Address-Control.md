@@ -22,7 +22,7 @@ Few controls were not ported to the UCI interface during the transition from Cla
 # Extended Configuration
 In order to enable extended configuration of the control create the JavaScript webresource with the function that returns the object of the following type:
 
-```json
+```
 {
     Fields: Array<string>,
     FormatAddress: Function,
@@ -87,7 +87,7 @@ Here is description of every property available on the configuration object:
 
 * FormatAddress - the function that is used to format the resulting address. It accepts "address" object that has following type:
 
-```json
+```
 {
     street1: string | null | undefined;
     street2: string | null | undefined;
