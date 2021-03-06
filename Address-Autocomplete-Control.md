@@ -11,7 +11,7 @@ The main task of this control is making address entering routine easier and dicr
 6. [Configure map provider settings](/AndrewButenko/ABControlsToolkit/wiki/Configure-Map-Provider-Settings).
 7. It is required for the proper work of the control all of the fields bound to be present on the form (it doesn't matter if field is visible or not).
 8. When all changes are done and published open the record form and start entering the address. If everything was configured the right way you should see the popup with list of the addresses and when address is chosen from the list correspond field have to be populated:
-[[Images/AddressAutocomplete/AA_Demo.GIF]]
+[[Images/AddressAutocomplete/AA_Demo.gif]]
 
 # Extended Configuration
 In order to enable extended configuration of the control create the JavaScript webresource with the function that returns the object of the following type:
