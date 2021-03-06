@@ -1,4 +1,3 @@
-# Composite Address Control
 Few controls were not ported to the UCI interface during the transition from Classic UI and "Composite Address Control" was one of those few. This control gives the same experience user used to have in Classic Client and introduce few enhancements that were not available in the previous version:
 * Showing/hidding of address fields without the code or business rules
 * Control is available not only for OOB entities like account/contact/lead but for custom entities as well

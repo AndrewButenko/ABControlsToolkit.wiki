@@ -1,4 +1,3 @@
-# Dependent Optionset Control
 This control is the new implementation of classic task with limiting of options available in one optionset depending on the value chosen in second optionset.
 
 # Usage Instructions

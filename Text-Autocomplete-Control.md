@@ -1,5 +1,7 @@
-To use this control you have to download and install the latest version of AB Controls Toolkit on your CDS instance that is available in [Releases](/AndrewButenko/ABControlsToolkit/releases).
+Microsoft delivers firstparty text autocomplete control. As a datasource it can use either entity view or labels of picklist.
+But what if there is a need to have more flexibility. This control gives you more flexibility and control over the list of values available for the autocomplete.
 
+# Basic Usage Instructions
 You have to create the JS webresource with the function that accepts text string and returns promise with an array of strings that are shown as autocomplete list before configurating the control. Here is an example of such function:
 
 ```javascript
