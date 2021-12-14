@@ -21,3 +21,86 @@ In order to enable extended configuration of the control create the JavaScript w
     ParseAddress: Function
 }
 ```
+
+Here is an example that demonstrates following scenario - BingMaps Api returns the full name of the state (New York, South Carolina e.t.c.) and customer requirements is to use 2 letters abbreviation instead (NY, SC, e.t.c.). The following code extends the handling of the OOB behavior for the address:
+
+```
+function getConfiguration(){
+    var stateMap = {
+            Alabama: "AL",
+            Alaska: "AK",
+            Arizona: "AZ",
+            Arkansas: "AR",
+            California: "CA",
+            Colorado: "CO",
+            Connecticut: "CT",
+            Delaware: "DE",
+            Florida: "FL",
+            Georgia: "GA",
+            Hawaii: "HI",
+            Idaho: "ID",
+            Illinois: "IL",
+            Indiana: "IN",
+            Iowa: "IA",
+            Kansas: "KS",
+            Kentucky: "KY",
+            Louisiana: "LA",
+            Maine: "ME",
+            Maryland: "MD",
+            Massachusetts: "MA",
+            Michigan: "MI",
+            Minnesota: "MN",
+            Mississippi: "MS",
+            Missouri: "MO",
+            Montana: "MT",
+            Nebraska: "NE",
+            Nevada: "NV",
+            "New Hampshire": "NH",
+            "New Jersey": "NJ",
+            "New Mexico": "NM",
+            "New York": "NY",
+            "North Carolina": "NC",
+            "North Dakota":	"ND",
+            Ohio: "OH",
+            Oklahoma: "OK",
+            Oregon: "OR",
+            Pennsylvania: "PA",
+            "Rhode Island": "RI",
+            "South Carolina": "SC",
+            "South Dakota": "SD",
+            Tennessee: "TN",
+            Texas: "TX",
+            Utah: "UT",
+            Vermont: "VT",
+            Virginia: "VA",
+            Washington: "WA",
+            "West Virginia": "WV",
+            Wisconsin: "WI",
+            Wyoming: "WY"
+    };
+
+    function parseAddress(address) {
+        return new Promise(function(resolve, reject){
+            if (address.country !== 'United States') {
+                resolve(address);
+                return;
+            }
+
+            var state = stateMap[address.state];
+
+            if (state) {
+                address.state = state;
+            }
+
+            resolve(address);
+        });
+    }
+
+    return {
+        ParseAddress: parseAddress
+    };
+}
+```
+
+Add the webresource to your system (in my example I used ab_/AddressAutocomplete.js webresource) and configure 'Configuration WebResource' and 'Configuration WebResource Method' parameters to use Name and Configuration Method Name as it shown on the following screenshot:
+[[Images/AddressAutocomplete/AA_ExtendedConfiguration.png]]
